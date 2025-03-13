@@ -1,72 +1,40 @@
-# LibreELEC Backupper Wiki
+# Welcome to LibreELEC Backupper Wiki
 
-<div align="center">
+Welcome to the official wiki for LibreELEC Backupper! This wiki provides detailed information about installing, configuring, and using the addon.
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
-![Kodi](https://img.shields.io/badge/kodi-20%20(Nexus)-green.svg)
-![LibreELEC](https://img.shields.io/badge/LibreELEC-12.0.2-red.svg)
-![License](https://img.shields.io/badge/license-GPL--2.0-orange.svg)
+## Quick Navigation
 
-A comprehensive backup solution for LibreELEC with automated scheduling support.
+- [Installation Guide](Installation)
+- [Configuration Guide](Configuration)
+- [Backup Guide](Backup)
+- [Restore Guide](Restore)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
 
-</div>
+## About LibreELEC Backupper
 
-## 👋 Welcome to the LibreELEC Backupper Wiki
+LibreELEC Backupper is a reliable backup solution for your LibreELEC system. It allows you to backup essential system components and restore them when needed.
 
-This wiki contains comprehensive documentation for the LibreELEC Backupper addon. Whether you're a new user looking to get started or an experienced user seeking advanced configuration options, you'll find the information you need here.
+### Key Features
 
-## 📚 Documentation Sections
+- Beautiful and intuitive user interface
+- Real-time progress tracking and file size display
+- Flexible storage options (Local/Remote)
+- Essential backup items selection
+- Compression options
+- Backup management
 
-### Getting Started
-- [Installation Guide](./Installation-Guide)
-- [Quick Start Guide](./Quick-Start-Guide)
-- [Frequently Asked Questions](./FAQ)
+### System Requirements
 
-### Features
-- [Backup Features](./Backup-Features)
-- [Restore Features](./Restore-Features)
-- [Scheduling](./Scheduling)
-- [Storage Options](./Storage-Options)
+- LibreELEC 10.0+
+- Kodi 19 (Matrix) or newer
+- Available storage space for backups
 
-### Advanced Topics
-- [Configuration Reference](./Configuration-Reference)
-- [Command Line Interface](./CLI-Reference)
-- [Custom Scripts](./Custom-Scripts)
-- [Performance Tuning](./Performance-Tuning)
+## Getting Started
 
-### Troubleshooting
-- [Common Issues](./Common-Issues)
-- [Error Messages](./Error-Messages)
-- [Log Files](./Log-Files)
-- [Recovery Options](./Recovery-Options)
+1. Download the latest release (`service.libreelec.backupper-1.1.0.zip`)
+2. Install via Kodi's "Install from zip file" option
+3. Configure your backup settings
+4. Start backing up your system
 
-### Development
-- [Contributing Guide](./Contributing)
-- [Building from Source](./Building-from-Source)
-- [API Documentation](./API-Documentation)
-- [Testing Guide](./Testing-Guide)
-
-## 🚨 Important Warning - Untested Features
-
-Some features in this addon are currently marked as **[UNTESTED]** and should be used with caution. These features have been implemented but have not undergone thorough testing in real-world environments.
-
-See the [Untested Features](./Untested-Features) page for more details.
-
-## 📅 Recent Updates
-
-- **2024-03-10**: Version 1.0.1 released with enhanced backup functionality
-- **2024-03-09**: Initial release of LibreELEC Backupper
-
-## 🔗 External Resources
-
-- [GitHub Repository](https://github.com/username/LibreELEC-Backupper)
-- [Release Notes](./Release-Notes)
-- [Roadmap](./Roadmap)
-- [License Information](./License-Information)
-
-## 👥 Community
-
-- [How to Contribute](./Contributing)
-- [Code of Conduct](./Code-of-Conduct)
-- [Community Forums](URL)
-- [Discord Server](URL) 
+For detailed instructions, visit our [Installation Guide](Installation) and [Configuration Guide](Configuration). 

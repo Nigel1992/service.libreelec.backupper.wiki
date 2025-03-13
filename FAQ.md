@@ -1,108 +1,90 @@
-# ❓ Frequently Asked Questions (FAQ)
+# Frequently Asked Questions (FAQ)
 
 ## General Questions
 
-### What is LibreELEC Backupper?
-LibreELEC Backupper is an addon that provides automated backup functionality for your LibreELEC system configuration, add-ons, and user data.
+### Q: What is LibreELEC Backupper?
+A: LibreELEC Backupper is an addon for Kodi that helps you backup and restore essential parts of your LibreELEC system, including configurations, addons, and user data.
 
-### Which LibreELEC versions are supported?
-The addon is compatible with LibreELEC 12.0+ and Kodi 20 (Nexus).
+### Q: Which LibreELEC versions are supported?
+A: LibreELEC Backupper supports LibreELEC 10.0 and newer versions, running Kodi 19 (Matrix) or newer.
 
-### Is it safe to use?
-Yes, the addon is designed with safety in mind. It performs verification checks before and after backups, and includes error recovery mechanisms.
+### Q: Where can I get the latest version?
+A: Download the latest version from our [GitHub Releases page](https://github.com/Nigel1992/service.libreelec.backupper/releases).
+
+## Installation
+
+### Q: How do I install the addon?
+A: Download the zip file and install through Kodi's "Install from zip file" option. See our [Installation Guide](Installation) for detailed steps.
+
+### Q: Will it be available in a repository?
+A: Yes, repository installation will be available soon. For now, please use the zip file installation method.
 
 ## Backup Questions
 
-### Where are my backups stored?
-By default, backups are stored in `/storage/backup`. You can change this location in the addon settings.
+### Q: What items can I backup?
+A: You can backup:
+- Configuration Files
+- Installed Add-ons
+- Add-on User Data and Settings
+- Repositories
+- Sources
 
-### How often should I create backups?
-We recommend:
-- Daily backups for systems with frequent changes
-- Weekly backups for stable systems
-- Monthly backups for minimal-change setups
+### Q: Where are backups stored?
+A: You can store backups either locally on your LibreELEC system or remotely using various protocols (SMB, NFS, FTP, SFTP, WebDAV).
 
-### What gets backed up?
-The addon can backup:
-- System configuration files
-- Add-on settings and data
-- User preferences
-- Custom keymaps
-- Sources and playlists
-- User profiles
-
-### How much space do backups require?
-Space requirements vary based on:
-- Number of installed add-ons
+### Q: How much space do backups need?
+A: Space requirements vary based on:
+- Number of installed addons
 - Amount of user data
-- Backup retention settings
-- Media file inclusion settings
+- Compression level used
+- Number of backups kept
 
-## Configuration Questions
+### Q: How are old backups managed?
+A: The addon automatically manages backups based on your settings, keeping between 5-50 backups and removing the oldest ones when needed.
 
-### How do I change backup settings?
-1. Go to Add-ons → Program add-ons
-2. Find LibreELEC Backupper
-3. Select Configure
-4. Modify desired settings
+## Remote Storage
 
-### Can I schedule automatic backups?
-Yes, you can schedule:
-- Hourly backups
-- Daily backups
-- Weekly backups
-Set your preferred schedule in the addon settings.
+### Q: Which remote storage types are supported?
+A: We support:
+- SMB (Windows shares)
+- NFS
+- FTP
+- SFTP
+- WebDAV
 
-### How many backups are kept?
-By default, the addon keeps 10 most recent backups. You can adjust this in settings.
+### Q: How do I test remote storage?
+A: Use the "Test Connection" feature in the addon settings after configuring your remote storage details.
 
 ## Troubleshooting
 
-### Backup Failed - What Should I Do?
-1. Check available storage space
-2. Verify write permissions
-3. Review error messages in Kodi log
-4. Try reducing backup scope
-5. Contact support if issues persist
+### Q: What if backup fails?
+A: Check:
+1. Available space
+2. Network connection (for remote storage)
+3. Permissions
+4. See [Troubleshooting Guide](Troubleshooting) for more details
 
-### System Slow After Backup?
-- Enable automatic cleanup in settings
-- Reduce backup retention count
-- Exclude unnecessary files
-- Schedule backups during off-peak hours
+### Q: What if restore fails?
+A: Try:
+1. Using a different backup
+2. Checking error messages
+3. Verifying system space
+4. See [Restore Guide](Restore) for more help
 
-### Missing Files in Backup?
-- Check file permissions
-- Verify backup location is accessible
-- Ensure sufficient storage space
-- Review backup scope settings
+### Q: Where are the log files?
+A: Log files are stored in Kodi's standard log location. Access them through Kodi's log viewer or file system.
 
 ## Support
 
-### Where can I get help?
-- [Report issues on GitHub](../../issues)
-- [Request features](../../issues)
-- [Join discussions](../../discussions)
-- Review documentation in [Wiki](../../wiki)
+### Q: How do I get help?
+A: You can:
+1. Check our [Documentation](Home)
+2. Visit our [GitHub Issues](https://github.com/Nigel1992/service.libreelec.backupper/issues)
+3. Post on the [LibreELEC Forum](https://forum.libreelec.tv/)
 
-### How can I contribute?
-- Submit bug reports
-- Suggest new features
-- Contribute code improvements
-- Help improve documentation
-
-## Advanced Usage
-
-### Can I customize what gets backed up?
-Yes, you can:
-- Select specific configuration files
-- Choose which add-ons to include
-- Filter user data
-- Exclude specific directories
-
-### Is there a command-line interface?
-Yes, advanced users can:
-- Trigger backups via CLI
-- Automate with custom scripts
-- Integrate with system tools
-- Schedule custom backup tasks 
+### Q: How do I report bugs?
+A: Open an issue on our [GitHub Issues page](https://github.com/Nigel1992/service.libreelec.backupper/issues) with:
+- Detailed description
+- Steps to reproduce
+- System information
+- Log files if available 
