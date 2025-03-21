@@ -40,6 +40,23 @@ If using remote storage:
 - **Upload Status**: Display persistent notifications during file uploads
 - **Completion Alerts**: Notify when backups finish or fail
 
+### Email Notifications
+- **Enable Email**: Turn on/off email notifications
+- **SMTP Settings**:
+  - Server: Your email server address
+  - Port: SMTP port number
+  - Username: Email account username
+  - Password: Email account password
+  - SSL/TLS: Enable secure connection
+  - From Address: Sender email address
+  - To Address: Recipient email address
+- **Test Email**: Verify your email settings
+- **Notification Types**:
+  - Backup Started
+  - Backup Completed
+  - Backup Failed
+- See [Email Notifications](Email-Notifications) for detailed setup
+
 ### Backup Management
 - **Maximum Backups**: Keep between 5-50 backups (older ones are automatically deleted)
 - **Compression Level**:
@@ -82,13 +99,20 @@ Available actions in the addon:
    - Use secure protocols (SFTP) when possible
    - Verify credentials and permissions
 
-3. **Backup Strategy**
+3. **Email Setup**
+   - Use secure SMTP settings
+   - Test email configuration
+   - Monitor spam folder
+   - Keep credentials secure
+
+4. **Backup Strategy**
    - Set up automated backups for regular protection
    - Choose appropriate scheduling frequency
    - Test restore process occasionally
    - Keep at least 2-3 known good backups
    - Monitor backup logs periodically
 
-For backup and restore instructions, see:
+For more information, see:
 - [Backup Guide](Backup)
-- [Restore Guide](Restore) 
+- [Restore Guide](Restore)
+- [Email Notifications](Email-Notifications) 

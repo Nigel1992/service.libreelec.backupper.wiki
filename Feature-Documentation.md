@@ -84,11 +84,19 @@ Settings → Scheduling:
 - Error alerts
 - Verification status
 
+#### Email Notifications
+- SMTP integration
+- HTML templates
+- Event-based alerts
+- Secure delivery
+- Status tracking
+
 #### Customization
 - Notification duration
 - Detail level
 - Silent mode
 - Priority settings
+- Email preferences
 
 ### 🌐 Network Features
 
@@ -103,6 +111,36 @@ Settings → Scheduling:
 - Backup mirroring
 - Location rotation
 - Failover support
+
+### 📧 Email System
+
+#### SMTP Integration
+- Server configuration
+- Secure authentication
+- SSL/TLS support
+- Port selection
+- Credentials management
+
+#### Template System
+- HTML formatting
+- Responsive design
+- Custom branding
+- Status indicators
+- Action buttons
+
+#### Event Handling
+- Backup started
+- Backup completed
+- Backup failed
+- Test emails
+- Status updates
+
+#### Security Features
+- Encrypted storage
+- Secure transmission
+- Password protection
+- Access control
+- Audit logging
 
 ## User Interface
 
@@ -203,6 +241,7 @@ Settings → Scheduling:
 - Enhanced compression
 - Backup encryption
 - Mobile app
+- Advanced email features
 
 #### Under Consideration
 - Delta backups
