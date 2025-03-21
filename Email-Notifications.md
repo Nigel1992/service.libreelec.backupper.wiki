@@ -113,13 +113,22 @@ If you encounter issues:
 ## Security Notes
 
 1. **Password Storage**
-   - Encrypted storage
-   - No plaintext
-   - Secure transmission
-   - Regular updates
+   - Stored in Kodi's settings.xml
+   - Consider using app-specific passwords
+   - Regularly update credentials
+   - Keep your system secure
 
 2. **Best Practices**
-   - Use app passwords
-   - Enable 2FA
-   - Regular password changes
-   - Monitor access 
+   - Use app passwords instead of main account password
+   - Enable 2FA on your email account
+   - Use a dedicated email account for notifications
+   - Monitor access logs
+   - Keep your LibreELEC system updated
+
+3. **Important Note**
+   - Email credentials are stored in plain text in settings.xml
+   - For enhanced security, consider using:
+     - App-specific passwords (recommended for Gmail)
+     - A dedicated email account for notifications
+     - Limited-privilege email account
+     - Regular password rotation 
