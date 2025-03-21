@@ -51,6 +51,22 @@ Emails are sent in HTML format with:
 - Consistent branding
 - Mobile-friendly formatting
 
+### Example Email Notification
+
+Here's an example of a successful backup notification:
+
+![Backup Completed Email](images/backup-completed-email.png)
+
+The email includes:
+- Clear success/failure status
+- Backup name and timestamp
+- Size information (original and compressed)
+- Storage location
+- Items included in backup
+- Completion time
+
+Each notification is designed to provide all relevant information at a glance while maintaining a clean, professional appearance.
+
 ## Troubleshooting
 
 ### Common Issues
