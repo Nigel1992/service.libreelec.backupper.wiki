@@ -1,44 +1,52 @@
-# Welcome to LibreELEC Backupper Wiki
+# LibreELEC Backupper
 
-Welcome to the official wiki for LibreELEC Backupper! This wiki provides detailed information about installing, configuring, and using the addon.
+A comprehensive backup solution for LibreELEC systems.
 
-## Quick Navigation
+## 🌟 Key Features
 
+- **Automated Backups**: Schedule regular backups
+- **Multiple Storage Options**: Local and remote storage support
+- **Smart Retention**: Automatic cleanup of old backups
+- **Email Notifications**: Get notified about backup status via email
+- **Flexible Configuration**: Customize what to backup
+- **Easy Recovery**: Simple restore process
+
+## 📚 Documentation
+
+### Getting Started
 - [Installation Guide](Installation)
 - [Configuration Guide](Configuration)
 - [Backup Guide](Backup)
 - [Restore Guide](Restore)
-- [Troubleshooting](Troubleshooting)
+
+### Advanced Topics
+- [Email Notifications](Email-Notifications)
+- [Feature Documentation](Feature-Documentation)
+- [Troubleshooting Guide](Troubleshooting)
 - [FAQ](FAQ)
 
-## About LibreELEC Backupper
+## 🆕 Latest Updates
 
-LibreELEC Backupper is a reliable backup solution for your LibreELEC system. It allows you to backup essential system components and restore them when needed.
+### Version 1.3.0
+- Added email notification system
+- SMTP configuration in settings
+- Beautiful HTML email templates
+- Test email functionality
+- Enhanced error handling
+- Improved documentation
 
-### Key Features
+## 🔧 Support
 
-- Automated backup scheduling (Daily/Weekly/Monthly)
-- Beautiful and intuitive user interface
-- Real-time progress tracking and file size display
-- Flexible storage options (Local/Remote)
-- Essential backup items selection
-- Compression options
-- Backup management
-- Debug mode for advanced users
-- Countdown notifications for scheduled backups
-- Persistent upload status tracking
+If you need help:
+1. Check the [Troubleshooting Guide](Troubleshooting)
+2. Review the [FAQ](FAQ)
+3. Search [GitHub Issues](https://github.com/Nigel1992/service.libreelec.backupper/issues)
+4. Create a new issue if needed
 
-### System Requirements
+## 🤝 Contributing
 
-- LibreELEC 10.0+
-- Kodi 19 (Matrix) or newer
-- Available storage space for backups
-
-## Getting Started
-
-1. Download the latest release (`service.libreelec.backupper-1.2.0.zip`)
-2. Install via Kodi's "Install from zip file" option
-3. Configure your backup settings and schedule
-4. Start backing up your system
-
-For detailed instructions, visit our [Installation Guide](Installation) and [Configuration Guide](Configuration). 
+We welcome contributions! See our [GitHub repository](https://github.com/Nigel1992/service.libreelec.backupper) for:
+- Feature requests
+- Bug reports
+- Code contributions
+- Documentation improvements 
