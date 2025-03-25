@@ -22,6 +22,7 @@ A comprehensive backup solution for LibreELEC systems.
 ### Advanced Topics
 - [Email Notifications](Email-Notifications)
 - [Feature Documentation](Feature-Documentation)
+- [Backup Rotation](Backup-Rotation)
 - [Troubleshooting Guide](Troubleshooting)
 - [FAQ](FAQ)
 
