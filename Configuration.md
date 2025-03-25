@@ -59,6 +59,11 @@ If using remote storage:
 
 ### Backup Management
 - **Maximum Backups**: Keep between 5-50 backups (older ones are automatically deleted)
+- **Backup Rotation**:
+  - Keep Newest: Retains the most recent backups
+  - Keep Oldest: Retains the oldest backups
+  - Keep Both Ends: Keeps both oldest and newest backups
+  - Warning: Enabling backup rotation will show a confirmation dialog to prevent accidental deletion of backups
 - **Compression Level**:
   - None: No compression (fastest, largest files)
   - Fast: Basic compression

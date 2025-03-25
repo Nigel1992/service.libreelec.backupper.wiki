@@ -43,7 +43,10 @@ A: Space requirements vary based on:
 - Number of backups kept
 
 ### Q: How are old backups managed?
-A: The addon automatically manages backups based on your settings, keeping between 5-50 backups and removing the oldest ones when needed.
+A: The addon automatically manages backups based on your settings, keeping between 5-50 backups and removing the oldest ones when needed. When enabling backup rotation, a warning dialog will appear to confirm your choice, preventing accidental deletion of backups. You can choose between three rotation strategies:
+- Keep Newest: Retains only the most recent backups
+- Keep Oldest: Retains only the oldest backups
+- Keep Both Ends: Keeps both oldest and newest backups, removing ones in the middle
 
 ## Remote Storage
 
