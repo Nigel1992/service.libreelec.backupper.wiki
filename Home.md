@@ -2,9 +2,11 @@
 
 A comprehensive backup solution for LibreELEC systems.
 
-## 📦 Current Version: 1.4.1
+## 📦 Current Version: 1.4.1.1
 
 Latest updates:
+- Fixed datetime parsing issue in scheduler
+- Improved error handling for schedule time parsing
 - Enhanced main menu UI with last backup and next scheduled backup information
 - Improved menu layout with visual separation between actions and information
 - Added backup rotation feature with configurable retention policies
