@@ -2,6 +2,15 @@
 
 A comprehensive backup solution for LibreELEC systems.
 
+## 📦 Current Version: 1.4.1
+
+Latest updates:
+- Enhanced main menu UI with last backup and next scheduled backup information
+- Improved menu layout with visual separation between actions and information
+- Added backup rotation feature with configurable retention policies
+- Added dedicated wiki documentation for backup rotation
+- Improved settings organization with subcategories
+
 ## 🌟 Key Features
 
 - **Automated Backups**: Schedule regular backups
