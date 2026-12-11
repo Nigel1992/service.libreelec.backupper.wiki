@@ -23,6 +23,13 @@ This guide helps resolve common issues with LibreELEC Backupper.
    - Confirm credentials
    - Test with passive mode
 
+4. **Google Drive connection or login fails**
+   - Confirm the browser says that Google Drive is connected
+   - Return to Kodi before the login request expires
+   - Use **Manage Google Drive account** to disconnect and reconnect
+   - Check that the selected Drive folder still exists and is writable
+   - Restart Kodi if the settings menu does not refresh
+
 ## Storage Issues
 
 ### Space Problems
@@ -68,6 +75,12 @@ This guide helps resolve common issues with LibreELEC Backupper.
    - Review error logs
    - Try alternative backup
 
+3. **Remote backups are not listed**
+   - Test the remote connection
+   - Confirm the remote folder is selected correctly
+   - For Google Drive, browse and reselect the folder after reconnecting
+   - Check that the backup file is a complete `.zip` archive
+
 ## System Issues
 
 ### Performance
@@ -98,55 +111,6 @@ This guide helps resolve common issues with LibreELEC Backupper.
    - Test with IP address
    - Check VPN if used
 
-## Email Issues
-
-### Email Not Sending
-1. **Check SMTP Settings**
-   - Verify server address and port
-   - Confirm username and password
-   - Test SSL/TLS settings
-   - Try different ports (587, 465)
-
-2. **Authentication Problems**
-   - Double-check credentials
-   - Enable "Less secure app access" if needed
-   - Use app-specific password for Gmail
-   - Verify 2FA settings
-
-3. **Connection Issues**
-   - Check internet connectivity
-   - Verify server status
-   - Test firewall settings
-   - Check DNS resolution
-
-### Email Format Problems
-1. **HTML Not Displaying**
-   - Check email client settings
-   - Try different email client
-   - Verify template format
-   - Check for encoding issues
-
-2. **Missing Information**
-   - Check template configuration
-   - Verify data collection
-   - Check log files
-   - Test with different content
-
-### Gmail-Specific Issues
-1. **App Password Required**
-   - Enable 2FA
-   - Generate app password
-   - Use app password in settings
-   - Test connection
-
-2. **Security Settings**
-   - Allow less secure apps
-   - Check Google account settings
-   - Verify login location
-   - Monitor security alerts
-
-For detailed email setup instructions, see [Email Notifications](Email-Notifications).
-
 ## Recovery Steps
 
 ### When All Else Fails
@@ -171,4 +135,4 @@ If issues persist:
    - Error messages
    - System logs
    - Steps to reproduce
-   - System configuration 
+   - System configuration

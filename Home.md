@@ -1,64 +1,79 @@
-# LibreELEC Backupper
+# LibreELEC Backupper Wiki
 
-A comprehensive backup solution for LibreELEC systems.
+The official documentation for **LibreELEC Backupper**, a Kodi addon for automated LibreELEC system backups, remote storage, Google Drive backups, and reliable restores.
 
-## 📦 Current Version: 1.4.1.1
+## Quick Navigation
 
-Latest updates:
-- Fixed datetime parsing issue in scheduler
-- Improved error handling for schedule time parsing
-- Enhanced main menu UI with last backup and next scheduled backup information
-- Improved menu layout with visual separation between actions and information
-- Added backup rotation feature with configurable retention policies
-- Added dedicated wiki documentation for backup rotation
-- Improved settings organization with subcategories
-
-## 🌟 Key Features
-
-- **Automated Backups**: Schedule regular backups
-- **Multiple Storage Options**: Local and remote storage support
-- **Smart Retention**: Automatic cleanup of old backups
-- **Email Notifications**: Get notified about backup status via email
-- **Flexible Configuration**: Customize what to backup
-- **Easy Recovery**: Simple restore process
-
-## 📚 Documentation
-
-### Getting Started
 - [Installation Guide](Installation)
 - [Configuration Guide](Configuration)
 - [Backup Guide](Backup)
 - [Restore Guide](Restore)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [GitHub Releases](https://github.com/Nigel1992/service.libreelec.backupper/releases)
 
-### Advanced Topics
-- [Email Notifications](Email-Notifications)
-- [Feature Documentation](Feature-Documentation)
+## About LibreELEC Backupper
+
+LibreELEC Backupper is a reliable backup solution for your LibreELEC system. It allows you to backup essential system components and restore them when needed.
+
+### Key Features
+
+- Automated backup scheduling (Daily/Weekly/Monthly)
+- Beautiful and intuitive user interface
+- Real-time progress tracking and file size display
+- Flexible storage options: Local, SMB, NFS, FTP, SFTP, WebDAV, and Google Drive
+- Essential backup items selection
+- Compression options
+- Backup management
+- Debug mode for advanced users
+- Countdown notifications for scheduled backups
+- Persistent upload status tracking
+- Smart Backup Rotation: Automatically manage backup files with configurable retention policies ([learn more](Backup-Rotation))
+- Remote Storage: Visual remote-folder browsing for supported backends
+- Google Drive: Browser OAuth login, folder selection, upload progress, browse, download, restore, reconnect, and disconnect
+- Email Notifications: Get notified about backup status and events
+- Flexible Scheduling: Configure backup times that work for you
+- Secure Storage: Support for encrypted remote connections
+
+### System Requirements
+
+- LibreELEC 10.0 or newer
+- Kodi 20 or newer
+- Available storage space for backups
+
+## Getting Started
+
+1. Download the latest [release ZIP](https://github.com/Nigel1992/service.libreelec.backupper/releases/latest)
+2. Install via Kodi's "Install from zip file" option
+3. Configure your backup settings and schedule
+4. Start backing up your system
+
+For detailed instructions, visit our [Installation Guide](Installation) and [Configuration Guide](Configuration).
+
+## Documentation
+
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Backup](Backup)
+- [Restore](Restore)
 - [Backup Rotation](Backup-Rotation)
-- [Troubleshooting Guide](Troubleshooting)
+- [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 
-## 🆕 Latest Updates
+## Support
 
-### Version 1.3.0
-- Added email notification system
-- SMTP configuration in settings
-- Beautiful HTML email templates
-- Test email functionality
-- Enhanced error handling
-- Improved documentation
+If you encounter any issues or have questions:
 
-## 🔧 Support
-
-If you need help:
-1. Check the [Troubleshooting Guide](Troubleshooting)
+1. Check the [Troubleshooting](Troubleshooting) guide
 2. Review the [FAQ](FAQ)
-3. Search [GitHub Issues](https://github.com/Nigel1992/service.libreelec.backupper/issues)
-4. Create a new issue if needed
+3. Search existing [Issues](https://github.com/Nigel1992/service.libreelec.backupper/issues)
+4. Join the [Discord community](https://discord.gg/9F2NZuydXT)
+5. Create a new issue if needed
 
-## 🤝 Contributing
+## Contributing
 
-We welcome contributions! See our [GitHub repository](https://github.com/Nigel1992/service.libreelec.backupper) for:
-- Feature requests
-- Bug reports
-- Code contributions
-- Documentation improvements 
+Contributions are welcome! Please read our [Contributing Guidelines](Contributing) before submitting pull requests.
+
+## License
+
+This project is licensed under the [GPL-2.0](LICENSE) license.

@@ -1,83 +1,58 @@
 # Backup Rotation
 
-## Overview
-The backup rotation feature in LibreELEC Backupper helps manage your backup files by automatically deleting older backups while keeping a specified number of backups. This feature helps prevent your storage from filling up with old backup files.
+The backup rotation feature helps manage your backup files by automatically maintaining a specified number of backups while removing older ones based on your chosen strategy.
 
-## Important Warning
-**When you enable backup rotation, the addon will delete ALL zip files in your backup folder that exceed your specified backup limit.** This means:
-- Only the specified number of backups will be kept
-- Any other .zip files in the backup folder will be deleted
-- This applies to both local and remote storage locations
+## ⚠️ Important Warning
+
+When enabled, the backup rotation feature will **automatically delete** ZIP files in your chosen backup folder that exceed your specified maximum number of backups. Please ensure you:
+- Use a dedicated folder for your backups
+- Do not store other ZIP files in the backup folder
+- Set an appropriate maximum number of backups to retain
 
 ## How It Works
 
-1. **Setting the Limit**
-   - You specify how many backups to keep (between 5-50)
-   - This number becomes your maximum backup limit
-   - Any backups beyond this limit will be automatically deleted
+The backup rotation feature provides three strategies for managing your backups:
 
-2. **Rotation Strategies**
-   - **Keep Newest**: Retains only the most recent backups, deleting the oldest ones
-     - Example: If you set 5 backups, only the 5 newest backups are kept
-   - **Keep Oldest**: Retains only the oldest backups, deleting newer ones
-     - Example: If you set 5 backups, the first 5 backups created are kept
-   - **Keep Both Ends**: Keeps both oldest and newest backups
-     - Example: If you set 6 backups, keeps the 3 oldest and 3 newest backups
+1. **Keep Newest** (Default): Retains the most recent backups up to your specified maximum, deleting the oldest ones.
+2. **Keep Oldest**: Preserves the oldest backups up to your specified maximum, removing newer ones that exceed the limit.
+3. **Keep Both Ends**: Maintains an equal number of oldest and newest backups, removing files from the middle of the date range.
 
-3. **Deletion Process**
-   - When a new backup is created, the system:
-     1. Scans the backup folder for all .zip files
-     2. Sorts them by date
-     3. Applies your chosen rotation strategy
-     4. Deletes excess backups immediately
+## Configuration
 
-## Safety Features
-
-1. **Warning Dialog**
-   - When enabling backup rotation, a warning dialog appears
-   - This prevents accidental enabling of the feature
-   - You must confirm your choice to proceed
-
-2. **Notifications**
-   - The addon notifies you when backups are deleted
-   - Shows how many backups were deleted
-   - Displays how many backups are being kept
+1. In the addon settings, navigate to the "Backup Settings" section
+2. Set your preferred "Maximum Number of Backups" (5-50, default is 10)
+3. Choose your "Backup Rotation Strategy"
+4. Ensure you have a dedicated backup folder selected
 
 ## Best Practices
 
-1. **Before Enabling**
-   - Review all .zip files in your backup folder
-   - Move any important files you want to keep
-   - Consider backing up critical files elsewhere
+1. **Dedicated Folder**: Always use a dedicated folder for your backups to prevent accidental deletion of other files
+2. **Regular Monitoring**: Check your backup folder periodically to ensure rotation is working as expected
+3. **Adequate Storage**: Choose a maximum backup number that your storage can comfortably accommodate
+4. **Important Backups**: Manually copy critical backups to a separate location if you need to preserve them indefinitely
 
-2. **Setting the Right Number**
-   - Consider your available storage space
-   - Think about how far back you might need to restore
-   - Balance between storage usage and backup history
+## Example Setup
 
-3. **Choosing a Strategy**
-   - **Keep Newest**: Best for most users who want recent backups
-   - **Keep Oldest**: Good for preserving initial system state
-   - **Keep Both Ends**: Ideal for tracking system changes over time
+```
+Backup Location: /storage/backups/libreelec/
+Maximum Backups: 10
+Strategy: Keep Newest
 
-## Configuration Steps
+Result: The system will maintain your 10 most recent backups in the folder,
+automatically removing older ones when new backups are created.
+```
 
-1. Go to addon settings
-2. Navigate to Backup Management section
-3. Set your desired number of backups to keep
-4. Choose your rotation strategy
-5. Confirm the warning dialog when enabling
+## Safety Tips
 
-## Troubleshooting
-
-If backups aren't being rotated properly:
-1. Check your backup folder permissions
-2. Verify the backup count setting
-3. Look for error messages in Kodi log
-4. Ensure your storage has proper write access
+1. Test the rotation feature with a small number of backups first
+2. Keep critical backups in a separate folder not managed by rotation
+3. Monitor available storage space regularly
+4. Review the backup logs to track rotation activities
 
 ## Related Settings
 
-- Maximum Backups: 5-50 (found in Backup Management)
-- Backup Location: Where files are stored and managed
-- Notifications: Keep track of rotation activities 
+- **Maximum Number of Backups**: Controls how many backups to retain
+- **Backup Rotation Strategy**: Determines which backups to keep/delete
+- **Backup Location**: Specifies where backups are stored and managed
+
+For more information about general backup settings, see the [Configuration](Configuration) page. 

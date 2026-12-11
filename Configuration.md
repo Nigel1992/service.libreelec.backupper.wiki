@@ -17,11 +17,13 @@ If using remote storage:
   - FTP
   - SFTP
   - WebDAV
+  - Google Drive (browser login; no username, password, or port fields)
 - **Remote Path**: Enter the path to your backup folder
 - **Username**: Your remote storage username
 - **Password**: Your remote storage password
 - **Port**: Custom port if needed (leave as 0 for default)
 - **Test Connection**: Verify your remote storage settings
+- **Remote Folder Browser**: Browse and select folders instead of typing paths where supported
 
 ### Scheduling Options
 - **Enable Scheduling**: Turn automated backups on/off
@@ -40,30 +42,8 @@ If using remote storage:
 - **Upload Status**: Display persistent notifications during file uploads
 - **Completion Alerts**: Notify when backups finish or fail
 
-### Email Notifications
-- **Enable Email**: Turn on/off email notifications
-- **SMTP Settings**:
-  - Server: Your email server address
-  - Port: SMTP port number
-  - Username: Email account username
-  - Password: Email account password
-  - SSL/TLS: Enable secure connection
-  - From Address: Sender email address
-  - To Address: Recipient email address
-- **Test Email**: Verify your email settings
-- **Notification Types**:
-  - Backup Started
-  - Backup Completed
-  - Backup Failed
-- See [Email Notifications](Email-Notifications) for detailed setup
-
 ### Backup Management
 - **Maximum Backups**: Keep between 5-50 backups (older ones are automatically deleted)
-- **Backup Rotation**:
-  - Keep Newest: Retains the most recent backups
-  - Keep Oldest: Retains the oldest backups
-  - Keep Both Ends: Keeps both oldest and newest backups
-  - Warning: Enabling backup rotation will show a confirmation dialog to prevent accidental deletion of backups
 - **Compression Level**:
   - None: No compression (fastest, largest files)
   - Fast: Basic compression
@@ -104,20 +84,13 @@ Available actions in the addon:
    - Use secure protocols (SFTP) when possible
    - Verify credentials and permissions
 
-3. **Email Setup**
-   - Use secure SMTP settings
-   - Test email configuration
-   - Monitor spam folder
-   - Keep credentials secure
-
-4. **Backup Strategy**
+3. **Backup Strategy**
    - Set up automated backups for regular protection
    - Choose appropriate scheduling frequency
    - Test restore process occasionally
    - Keep at least 2-3 known good backups
    - Monitor backup logs periodically
 
-For more information, see:
+For backup and restore instructions, see:
 - [Backup Guide](Backup)
 - [Restore Guide](Restore)
-- [Email Notifications](Email-Notifications) 

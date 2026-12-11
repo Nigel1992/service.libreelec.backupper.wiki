@@ -1,170 +1,138 @@
-# 🔧 Troubleshooting Guide
+# Troubleshooting Guide
 
-## Common Issues
+This guide helps resolve common issues with LibreELEC Backupper.
 
-### 🚫 Backup Creation Failures
+## Connection Issues
 
-#### Issue: Insufficient Storage Space
-**Symptoms:**
-- Backup fails to start
-- Error message about storage space
-- Incomplete backups
+### Remote Storage Problems
+1. **Can't Connect to Remote Storage**
+   - Verify network connection
+   - Check credentials
+   - Confirm server is online
+   - Test with correct port
 
-**Solutions:**
-1. Check available space:
-   ```bash
-   df -h /storage
-   ```
-2. Clean up old backups
-3. Reduce backup retention count
-4. Choose a different backup location
+2. **SMB Connection Fails**
+   - Check share permissions
+   - Verify Windows networking
+   - Try IP instead of hostname
+   - Check SMB version compatibility
 
-#### Issue: Permission Errors
-**Symptoms:**
-- Access denied messages
-- Cannot write to backup location
-- Failed to create directory
+3. **FTP/SFTP Issues**
+   - Verify port numbers
+   - Check firewall settings
+   - Confirm credentials
+   - Test with passive mode
 
-**Solutions:**
-1. Verify backup location permissions
-2. Check ownership of directories
-3. Use default backup location
-4. Run as correct user context
+4. **Google Drive connection or login fails**
+   - Confirm the browser says that Google Drive is connected
+   - Return to Kodi before the login request expires
+   - Use **Manage Google Drive account** to disconnect and reconnect
+   - Check that the selected Drive folder still exists and is writable
+   - Restart Kodi if the settings menu does not refresh
 
-### 🐌 Performance Issues
+## Storage Issues
 
-#### Issue: System Slowdown During Backup
-**Symptoms:**
-- Kodi becomes unresponsive
-- High CPU/memory usage
-- Delayed system response
-
-**Solutions:**
-1. Enable resource optimization:
-   - Activate cleanup after backup
-   - Use incremental backups
-   - Schedule during off-peak hours
-2. Reduce backup scope
-3. Increase cleanup frequency
-
-#### Issue: Memory Usage Problems
-**Symptoms:**
-- Out of memory errors
-- System crashes
-- Backup process termination
-
-**Solutions:**
-1. Enable automatic cleanup
-2. Reduce concurrent operations
-3. Split large backups
-4. Monitor system resources
-
-### 📁 File-Related Issues
-
-#### Issue: Missing Files in Backup
-**Symptoms:**
-- Incomplete backups
-- Verification failures
-- Missing configuration files
-
-**Solutions:**
-1. Check file permissions
-2. Verify source files exist
-3. Review backup scope
-4. Check for file locks
-
-#### Issue: Corrupt Backup Files
-**Symptoms:**
-- Verification fails
-- Cannot restore from backup
-- Checksum mismatches
-
-**Solutions:**
-1. Enable backup verification
-2. Use stable storage medium
-3. Check for disk errors
-4. Maintain backup redundancy
-
-## Advanced Troubleshooting
-
-### 📊 Diagnostic Tools
-
-#### Log Analysis
-1. Access Kodi log:
-   - Settings → System → Logging
-   - Enable debug logging
-2. Check system logs:
-   ```bash
-   journalctl -u kodi
-   ```
-3. Review backup logs in addon data directory
-
-#### Performance Monitoring
-1. Monitor system resources:
-   ```bash
-   top
-   df -h
-   free -m
-   ```
-2. Check network performance for remote backups
-3. Monitor disk I/O
-
-### 🔍 Common Error Messages
-
-#### "Failed to create backup directory"
-**Cause:** Permission issues or space constraints
-**Solution:**
-1. Check directory permissions
-2. Verify available space
-3. Use alternative location
-
-#### "Verification failed"
-**Cause:** Backup integrity issues
-**Solution:**
-1. Enable detailed verification
-2. Check source files
-3. Verify storage medium
-
-#### "Resource temporarily unavailable"
-**Cause:** System resource constraints
-**Solution:**
-1. Reduce backup scope
-2. Schedule during off-peak
-3. Enable resource optimization
-
-## Prevention Tips
-
-### 🛡️ Best Practices
-
-1. Regular Maintenance:
+### Space Problems
+1. **Not Enough Space**
    - Clean old backups
-   - Verify backup integrity
-   - Monitor storage space
+   - Use higher compression
+   - Free up system storage
+   - Check available space
 
-2. Optimal Configuration:
-   - Use recommended settings
-   - Enable verification
-   - Set appropriate schedules
+2. **Can't Write to Location**
+   - Check permissions
+   - Verify path exists
+   - Test write access
+   - Check disk health
 
-3. Backup Strategy:
-   - Multiple backup locations
-   - Regular testing
-   - Documentation
+## Backup Issues
+
+### Creation Problems
+1. **Backup Fails to Start**
+   - Check addon permissions
+   - Verify settings
+   - Restart Kodi
+   - Check system resources
+
+2. **Backup Incomplete**
+   - Check available space
+   - Verify network stability
+   - Monitor system logs
+   - Try smaller backup set
+
+## Restore Issues
+
+### Restore Problems
+1. **Can't Find Backup**
+   - Check backup location
+   - Verify file exists
+   - Check file permissions
+   - Try alternative location
+
+2. **Restore Fails**
+   - Check backup integrity
+   - Verify system space
+   - Review error logs
+   - Try alternative backup
+
+3. **Remote backups are not listed**
+   - Test the remote connection
+   - Confirm the remote folder is selected correctly
+   - For Google Drive, browse and reselect the folder after reconnecting
+   - Check that the backup file is a complete `.zip` archive
+
+## System Issues
+
+### Performance
+1. **Slow Backup/Restore**
+   - Check system load
+   - Verify network speed
+   - Adjust compression
+   - Close other applications
+
+2. **System Unresponsive**
+   - Monitor resource usage
+   - Check log files
+   - Restart if necessary
+   - Reduce backup size
+
+## Error Messages
+
+### Common Errors
+1. **"Access Denied"**
+   - Check permissions
+   - Verify credentials
+   - Test with different user
+   - Check SELinux/AppArmor
+
+2. **"Network Unreachable"**
+   - Check connectivity
+   - Verify DNS settings
+   - Test with IP address
+   - Check VPN if used
+
+## Recovery Steps
+
+### When All Else Fails
+1. **Reset Addon Settings**
+   - Clear addon data
+   - Reconfigure settings
+   - Test with minimal config
+   - Gradually add features
+
+2. **Manual Recovery**
+   - Access backup files directly
+   - Copy files manually
+   - Check file permissions
+   - Document changes
 
 ## Getting Help
 
-### 📢 Support Resources
-
-1. Community Support:
-   - [GitHub Issues](../../issues)
-   - [Discussions](../../discussions)
-   - [FAQ](FAQ)
-
-2. Documentation:
-   - [Installation Guide](installation_guide)
-   - [Wiki Home](Home)
-
-3. Reporting Problems:
-   - Provide log files
-   - Describe steps to reproduce
-   - Include system information 
+If issues persist:
+1. Check [GitHub Issues](https://github.com/Nigel1992/service.libreelec.backupper/issues)
+2. Post on [LibreELEC Forum](https://forum.libreelec.tv/)
+3. Include:
+   - Error messages
+   - System logs
+   - Steps to reproduce
+   - System configuration
